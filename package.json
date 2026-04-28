@@ -1,0 +1,25 @@
+{
+  "name": "serverless-framework-estudo",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Joao-Oliveira9/Serverless-Framework-Estudo#readme",
+  "bugs": {
+    "url": "https://github.com/Joao-Oliveira9/Serverless-Framework-Estudo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joao-Oliveira9/Serverless-Framework-Estudo.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "offline": "^0.0.1",
+    "serverless": "^4.34.0",
+    "serverless-offline": "^14.5.0"
+  }
+}
